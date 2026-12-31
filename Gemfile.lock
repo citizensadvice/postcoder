@@ -85,7 +85,7 @@ GEM
       ruby2_keywords (~> 0.0.1)
     newrelic_rpm (10.7.1)
       logger
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     parallel (1.27.0)
     parser (3.3.9.0)
       ast (~> 2.4.1)
@@ -98,7 +98,7 @@ GEM
       date
       stringio
     public_suffix (7.1.0)
-    puma (7.2.1)
+    puma (7.2.3)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -226,7 +226,7 @@ DEPENDENCIES
   debug
   http
   newrelic_rpm
-  puma (~> 7.2.1)
+  puma (~> 7.2.3)
   rack-test
   rackup
   redis
